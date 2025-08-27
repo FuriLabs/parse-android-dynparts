@@ -1,8 +1,8 @@
 Source: parse-android-dynparts
 Priority: optional
 Maintainer: TheKit <thekit@disroot.org>
-Build-Depends: cmake, debhelper (>= 9), libssl-dev
-Standards-Version: 3.8.4
+Build-Depends: cmake, debhelper-compat (= 13), libssl-dev
+Standards-Version: 4.7.0
 
 Package: parse-android-dynparts
 Section: binary
